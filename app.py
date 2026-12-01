@@ -2,12 +2,12 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
-st.title("Penjualan Kantin")
+st.title("penjualan Kantin")
 st.caption("Aplikasi Untuk Memantau Penjualan")
 
 # Membaca dataset dan hitung omzet penjualan
 data = pd.read_csv(
-    Path(__file__).with_name("Penjualan_kantin.csv"), 
+    Path(__file__).with_name("penjualan_kantin.csv"), 
     parse_dates=["tanggal"]
 )
 data["omzet"] = data["harga_satuan"] * data["jumlah"]
